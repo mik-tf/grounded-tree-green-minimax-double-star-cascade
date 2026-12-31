@@ -2,7 +2,7 @@
 title: "Upper-Regime Minimax Green's Diagonals on Grounded Trees and Reverse-Degree Activation on Adjacent Double-Stars"
 description: "For any finite connected grounded tree, we solve the upper-regime Green's diagonal minimax problem in closed form via positive tree multipliers. On adjacent unequal double-stars S(k,l; d=1, L=2), we solve the full intermediate regime with slack large hub H and prove a reverse-degree cascade where the smaller hub activates strictly before the larger hub."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 05C05, 15B48, 31C20, 90C47 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822634](https://doi.org/10.5281/zenodo.25822634). Preprint. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -382,7 +382,7 @@ The exponential Green's kernel $G^*(r)_{ij} = \frac{r}{1 - r^2} r^{\mathrm{dist}
 
 # Code and data {#sec.code}
 
-The Lean 4 formalization (`lean/`), zero-libm C99 certifier (`code/certify_tree_doublestar.c`), Python verification and figure scripts (`code/verify.py`, `code/make_figures.py`), and archived verification logs (`results/`) accompany this paper; `README.md` documents the `make check`, `make c99`, and Lean commands to reproduce all checks. The code and data are archived at https://github.com/mik-tf/grounded-tree-green-minimax-double-star-cascade; the archived DOI is added in version 1.0.1.
+The Lean 4 formalization (`lean/`), zero-libm C99 certifier (`code/certify_tree_doublestar.c`), Python verification and figure scripts (`code/verify.py`, `code/make_figures.py`), and archived verification logs (`results/`) accompany this paper; `README.md` documents the `make check`, `make c99`, and Lean commands to reproduce all checks. The code and data are archived at https://github.com/mik-tf/grounded-tree-green-minimax-double-star-cascade (DOI: 10.5281/zenodo.25822634).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

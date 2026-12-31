@@ -2,7 +2,7 @@
 title: "Why the smaller hub moves first: minimax Green's diagonals on trees and double-stars"
 description: "A plain-language introduction to the paper: on any finite grounded tree, an exact exponential law governs peak voltage minimization above threshold, and when two unequal hubs meet directly, the smaller hub receives protection strictly before the larger one."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Why the smaller hub moves first"
 
 **Keywords.** resistor networks; discrete Green's function; tree Laplacians; double-star graphs; minimax optimization.
 
-*Version 1.0, 2026-12-30. Preprint. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822634](https://doi.org/10.5281/zenodo.25822634). Preprint. This text is licensed under CC BY 4.0.*
 
 # Equalizing peak voltages on any tree {#sec.tree}
 

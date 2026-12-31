@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822634](https://doi.org/10.5281/zenodo.25822634))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822634.svg)](https://doi.org/10.5281/zenodo.25822634)
 
 On any finite connected unit-edge tree with grounded boundary leaves and on adjacent unequal double-star trees, this research paper characterizes the universal upper-regime minimax Green's diagonal potential and establishes the exact intermediate regime and reverse-degree hub activation cascade.
 
@@ -40,7 +42,7 @@ The Lean 4 project (`lean/`) build succeeds (with Mathlib manifest/import and un
 
 ## Cite as
 
-Michaël Perreault, *Upper-Regime Minimax Green's Diagonals on Grounded Trees and Reverse-Degree Activation on Adjacent Double-Stars*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Upper-Regime Minimax Green's Diagonals on Grounded Trees and Reverse-Degree Activation on Adjacent Double-Stars*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
