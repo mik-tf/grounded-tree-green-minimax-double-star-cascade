@@ -1,0 +1,31 @@
+{
+  "title": "Upper-Regime Minimax Green's Diagonals on Grounded Trees and Reverse-Degree Activation on Adjacent Double-Stars",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/grounded-tree-green-minimax-double-star-cascade",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For any finite connected unit-edge tree with grounded boundary leaves, we solve the upper-regime minimax Green's diagonal problem in closed form via positive tree multipliers. On adjacent unequal double-stars S(k, l; d = 1, L = 2) with k &gt; l &gt;= 3, we solve the complete intermediate regime where the larger hub H stays unfunded and slack while all other diagonals equalize, proving a reverse-degree hub activation cascade M_2 &lt; M_1 in which the smaller hub B activates strictly before H. Core tree-factorization, remainder-duality, double-star ordering, and scalar contradiction lemmas are formalised in Lean 4 on Mathlib v4.36.0 alongside a zero-libm C99 exact rational certifier.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Green's function",
+    "grounded Laplacian",
+    "minimax optimization",
+    "tree distance matrix",
+    "double-star graph",
+    "M-matrices"
+  ],
+  "language": "eng"
+}

@@ -1,0 +1,8 @@
+COMPILER=gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+FMA_O0=0 FMA_O2=0
+sha256 (-O0): 13bf78fe90994bc0cc402858652fcf0bc37a49df4757925a9b16d482dbddfb9d
+sha256 (-O2): 13bf78fe90994bc0cc402858652fcf0bc37a49df4757925a9b16d482dbddfb9d
+sha256 (UBSan): 13bf78fe90994bc0cc402858652fcf0bc37a49df4757925a9b16d482dbddfb9d
+FMA=0 -O0 == -O2 == UBSan+ASan (byte-identical SHA-256: 13bf78fe90994bc0cc402858652fcf0bc37a49df4757925a9b16d482dbddfb9d)
+PASS: clean suite passed all 17 exact checks and rejected all 4 sabotaged mutants
+ALL_CERT_PASS

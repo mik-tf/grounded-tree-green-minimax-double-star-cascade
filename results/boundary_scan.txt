@@ -1,0 +1,9 @@
+# Adversarial boundary-hypothesis scan (MT-425)
+
+Checks boundary transitions and out-of-scope hypotheses:
+- S(4,3) near M1=14.750000: at M1-0.2 w_H=0.00e+00 (zero), at M1+0.2 w_H=1.7983e-02 (>0)
+- S(4,3) near M2=7.337163: at M2-0.2 w_B=0.00e+00 (zero), at M2+0.2 w_B=1.9074e-02 (>0)
+- Ungrounded hypothesis check (sum g_i = 0) rejected cleanly: Grounded leaf sum must be >= 1
+- S(5,3) near M1=25.600000: at M1-0.2 w_H=0.00e+00 (zero), at M1+0.2 w_H=1.7110e-02 (>0)
+- S(5,3) near M2=8.606062: at M2-0.2 w_B=0.00e+00 (zero), at M2+0.2 w_B=1.7068e-02 (>0)
+- Ungrounded hypothesis check (sum g_i = 0) rejected cleanly: Grounded leaf sum must be >= 1

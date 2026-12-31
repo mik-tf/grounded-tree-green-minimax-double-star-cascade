@@ -1,0 +1,10 @@
+import TreeGreenDoublestar
+
+#print axioms TreeGreenDoublestar.tree_multiplier_positivity
+#print axioms TreeGreenDoublestar.tree_kernel_inverse
+#print axioms TreeGreenDoublestar.tree_multiplier_telescoping
+#print axioms TreeGreenDoublestar.variational_minimax_with_slack
+#print axioms TreeGreenDoublestar.double_star_clique_ineq
+#print axioms TreeGreenDoublestar.double_star_x_and_r2_ordering
+#print axioms TreeGreenDoublestar.edge_schur_ratio_bound
+#print axioms TreeGreenDoublestar.no_earlier_hub_activation

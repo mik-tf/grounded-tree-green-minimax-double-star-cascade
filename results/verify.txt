@@ -1,0 +1,29 @@
+=== 1. EXACT RATIONAL CHECKS FOR THEOREM 1 (fractions.Fraction) ===
+  PASS singleton_g3          : n= 1, r0(T)=0.3027756377, rem_err=1.86e-53
+  PASS path_4_end_ground     : n= 4, r0(T)=0.5, rem_err=1.24e-51
+  PASS branched_mixed_ground : n= 7, r0(T)=0.25, rem_err=1.49e-52
+  PASS double_star_4_3       : n= 9, r0(T)=0.25, rem_err=3.5e-52
+  PASS double_star_5_3       : n=10, r0(T)=0.2, rem_err=1.84e-52
+  PASS double_star_4_4       : n=10, r0(T)=0.25, rem_err=1.52e-52
+
+=== 2. 50-DIGIT MPMATH & NUMPY CHECKS FOR THEOREM 2 ===
+  PASS S(4,3): M2=7.337163431 < M1=14.75, r2=0.324841791162, S(M2)=0.3631636104, S(M1)=0.2666666667, inv_err=2.4e-54, dual_err=8.4e-52, np_err<1e-14, min_b=0.68236, max_H_ratio=0.358066
+  PASS S(5,3): M2=8.606062358 < M1=25.6, r2=0.319299784213, S(M2)=0.355548823, S(M1)=0.2083333333, inv_err=2.6e-54, dual_err=1.2e-51, np_err<1e-14, min_b=0.69476, max_H_ratio=0.307401
+  PASS S(6,3): M2=9.834666882 < M1=38.5, r2=0.31539718121, S(M2)=0.3502371561, S(M1)=0.1714285714, inv_err=2.4e-54, dual_err=1.2e-51, np_err<1e-14, min_b=0.70383, max_H_ratio=0.269262
+  PASS S(6,4): M2=20.45848454 < M1=41.66666667, r2=0.244868167006, S(M2)=0.2604870816, S(M1)=0.1714285714, inv_err=2.9e-54, dual_err=6.7e-52, np_err<1e-14, min_b=0.76164, max_H_ratio=0.227972
+  PASS control S(4,4): simultaneous r0=0.25, M2=M1=16.0, S(M2)=S(M1)=0.2666666667, diag_err=4.5e-53
+  PASS Table 1 exact rounded-value assertion (all 5 rows)
+
+=== 3. PURE-NUMPY MINIMAX REGIME VERIFICATION (0 <= M < M_2, [M_2, M_1], M > M_1) ===
+  PASS S(4,3) M= 0.000 (< M2= 7.337): S*=0.615385 > S(M2)=0.363164, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(4,3) M= 2.568 (< M2= 7.337): S*=0.488552 > S(M2)=0.363164, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(4,3) M= 5.503 (< M2= 7.337): S*=0.402615 > S(M2)=0.363164, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(4,3) M=11.044 in (M2,M1): S*=0.307060, w_H=0.00e+00, w_B=0.3635
+  PASS S(4,3) M=20.650 (> M1=14.750): S*=0.223695 < S(M1)=0.266667, w_H=0.5384, w_B=1.3247
+  PASS S(5,3) M= 0.000 (< M2= 8.606): S*=0.612903 > S(M2)=0.355549, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(5,3) M= 3.012 (< M2= 8.606): S*=0.478681 > S(M2)=0.355549, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(5,3) M= 6.455 (< M2= 8.606): S*=0.394283 > S(M2)=0.355549, w_H=0.00e+00, w_B=0.00e+00
+  PASS S(5,3) M=17.103 in (M2,M1): S*=0.261888, w_H=0.00e+00, w_B=0.7669
+  PASS S(5,3) M=35.840 (> M1=25.600): S*=0.169881 < S(M1)=0.208333, w_H=0.8786, w_B=2.5478
+
+ALL_VERIFY_PASS

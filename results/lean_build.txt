@@ -1,0 +1,47 @@
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [18250/18260] Replayed TreeGreenDoublestar.Defs
+warning: TreeGreenDoublestar/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18260] Ran TreeGreenDoublestar.Defs:irArts
+warning: TreeGreenDoublestar/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18260] Replayed TreeGreenDoublestar.Minimax
+warning: TreeGreenDoublestar/Minimax.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18260] Ran TreeGreenDoublestar.Minimax:irArts
+warning: TreeGreenDoublestar/Minimax.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18256/18260] Built TreeGreenDoublestar.DoubleStar (27s)
+warning: TreeGreenDoublestar/DoubleStar.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: TreeGreenDoublestar/DoubleStar.lean:22:33: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TreeGreenDoublestar/DoubleStar.lean:22:47: Variable name `hx1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18257/18260] Ran TreeGreenDoublestar.DoubleStar:irArts
+warning: TreeGreenDoublestar/DoubleStar.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18258/18260] Built TreeGreenDoublestar (5.7s)
+Build completed successfully (18260 jobs).
+--- AXIOMS ---
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'TreeGreenDoublestar.tree_multiplier_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.tree_kernel_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.tree_multiplier_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.variational_minimax_with_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.double_star_clique_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.double_star_x_and_r2_ordering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.edge_schur_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TreeGreenDoublestar.no_earlier_hub_activation' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- LEANCHECKER ---
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+leanchecker TreeGreenDoublestar.Defs exit 0
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+leanchecker TreeGreenDoublestar.TreeIdentity exit 0
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+leanchecker TreeGreenDoublestar.Minimax exit 0
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+leanchecker TreeGreenDoublestar.DoubleStar exit 0
+ALL_LEAN_PASS
